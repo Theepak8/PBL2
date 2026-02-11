@@ -1,0 +1,57 @@
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+#j1 
+{
+    width: 50px;
+}
+#j2
+{
+    width: 50px
+}
+#j3
+{
+    width: 50px;
+}
+#j4
+{
+    width: 50px;
+}#j5
+{
+    width: 50px;
+}
+
+#i1
+{
+width: 100px;
+}
+#i2
+{
+width: 100px;
+}
+#i3
+{
+width: 100px;
+}
+#i4
+{
+width: 100px;
+}
+#i5
+{
+width: 100px;
+}
+
